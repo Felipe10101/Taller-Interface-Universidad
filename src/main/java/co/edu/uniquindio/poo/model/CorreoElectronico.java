@@ -14,10 +14,6 @@ public class CorreoElectronico implements INotificar {
             return EstadoNoticia.NO_ENVIADA;
         }
 
-        System.out.println("Enviando correo a: " + email);
-        System.out.println("Titulo: " + noticia.getTitulo());
-        System.out.println("Descripcion: " + noticia.getDescripcion());
-
         return EstadoNoticia.ENVIADA;
     }
 

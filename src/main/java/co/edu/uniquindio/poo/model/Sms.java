@@ -14,10 +14,6 @@ public class Sms implements INotificar {
             return EstadoNoticia.NO_ENVIADA;
         }
 
-        System.out.println("Enviando SMS al numero: " + numeroTelefono);
-        System.out.println("Titulo: " + noticia.getTitulo());
-        System.out.println("Descripcion: " + noticia.getDescripcion());
-
         return EstadoNoticia.ENVIADA;
     }
 

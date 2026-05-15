@@ -48,11 +48,10 @@ public class Noticia {
 
     @Override
     public String toString() {
-        return "Noticia{" +
-                "titulo='" + titulo + '\'' +
-                ", descripcion='" + descripcion + '\'' +
-                ", etiqueta='" + etiqueta + '\'' +
-                ", estado=" + estado +
-                '}';
+        return "Noticia: " +
+                "\nTitulo: " + titulo +
+                "\nDescripcion: " + descripcion  +
+                "\nEtiqueta: " + etiqueta +
+                "\nEstado: " + estado ;
     }
 }
